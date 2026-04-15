@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>个人品牌网站 - 首页</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- 导航栏 -->
+    <nav class="navbar">
+        <div class="container">
+            <a href="#home" class="logo">LOGO</a>
+            <div class="nav-links">
+                <a href="#home" class="active">首页</a>
+                <a href="#about">技能</a>
+                <a href="#portfolio">作品</a>
+                <a href="#services">服务</a>
+                <a href="#contact">联系方式</a>
+            </div>
+            <div class="burger">
+                <div class="line"></div>
+                <div class="line"></div>
+                <div class="line"></div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- 首页 -->
+    <section class="home" id="home">
+        <div class="container">
+            <div class="home-content">
+                <h1>专注于创造<br>有意义的设计</h1>
+                <p>我是一名网页设计师，致力于通过极简设计传达品牌价值</p>
+                <div class="home-buttons">
+                    <a href="#portfolio" class="btn primary">查看作品</a>
+                    <a href="#contact" class="btn secondary">联系我</a>
+                </div>
+            </div>
+            <div class="home-image">
+                <img src="https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=professional%20portrait%20of%20a%20web%20designer%2C%20minimalist%20style%2C%20neutral%20background&image_size=portrait_4_3" alt="个人形象照" class="profile-image">
+            </div>
+        </div>
+    </section>
+
+
+
+    <!-- 技能板块 -->
+    <section class="skills-section" id="about">
+        <div class="container">
+            <h2>技能板块</h2>
+            <div class="skills-grid">
+                <div class="skill-card design-skills">
+                    <div class="skill-icon">🎨</div>
+                    <h3>设计技能</h3>
+                    <ul class="skill-list">
+                        <li><strong>UI界面设计</strong> - 创造美观直观的用户界面</li>
+                        <li><strong>图标设计</strong> - 设计简洁明了的图标</li>
+                        <li><strong>原型设计</strong> - 快速构建交互原型</li>
+                        <li>视觉分层 - 营造深度和层次感</li>
+                        <li>色彩搭配 - 创造和谐的色彩方案</li>
+                        <li>版式布局 - 优化信息呈现</li>
+                        <li>审美能力和创意能力</li>
+                        <li>交互设计基础原理</li>
+                    </ul>
+                </div>
+                <div class="skill-card tools-skills">
+                    <div class="skill-icon">🛠️</div>
+                    <h3>工具技能</h3>
+                    <ul class="skill-list">
+                        <li><strong>Figma</strong> - 团队协作设计工具</li>
+                        <li><strong>Photoshop</strong> - 图像编辑和处理</li>
+                        <li><strong>Illustrator</strong> - 矢量图形设计</li>
+                        <li>AE基础操作 - 制作简单动效</li>
+                    </ul>
+                </div>
+                <div class="skill-card other-skills">
+                    <div class="skill-icon">📋</div>
+                    <h3>其他技能</h3>
+                    <ul class="skill-list">
+                        <li>设计规范制定方法</li>
+                        <li>用户调研与需求分析</li>
+                        <li>普通话标准，沟通表达流畅</li>
+                        <li>高效对接产品、开发团队</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 教育背景 -->
+    <section class="education" id="education">
+        <div class="container">
+            <h2>教育背景</h2>
+            <div class="education-content">
+                <div class="education-item">
+                    <h3>南京信息职业技术学院</h3>
+                    <p class="education-period">2019年09月至2022年06月</p>
+                    <p class="education-major">影视动画专业 | 专科文凭</p>
+                    <h4>核心课程</h4>
+                    <ul class="education-courses">
+                        <li>平面色彩构成</li>
+                        <li>特效设计</li>
+                        <li>角色设计</li>
+                        <li>3D手绘模型设计</li>
+                        <li>动画原理</li>
+                        <li>剧本与分镜</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 作品展示 -->
+    <section class="portfolio" id="portfolio">
+        <div class="container">
+            <h2>作品展示</h2>
+            <div class="portfolio-filter">
+                <button class="filter-btn active" data-filter="all">全部</button>
+                <button class="filter-btn" data-filter="web">网页设计</button>
+                <button class="filter-btn" data-filter="app">APP设计</button>
+                <button class="filter-btn" data-filter="brand">品牌设计</button>
+            </div>
+            <div class="portfolio-grid">
+                <div class="portfolio-item web">
+                    <a href="portfolio-item1.html" class="portfolio-card">
+                        <img src="work-cover-1.jpg" alt="企业官网设计" class="card-image">
+                        <div class="card-content">
+                            <h3>企业官网设计</h3>
+                            <p>为科技公司设计的响应式官网</p>
+                        </div>
+                    </a>
+                </div>
+                <div class="portfolio-item app">
+                    <a href="portfolio-item2.html" class="portfolio-card">
+                        <img src="work-cover-2.jpg" alt="移动应用界面" class="card-image">
+                        <div class="card-content">
+                            <h3>移动应用界面</h3>
+                            <p>健康管理应用的UI/UX设计</p>
+                        </div>
+                    </a>
+                </div>
+                <div class="portfolio-item brand">
+                    <a href="portfolio-item3.html" class="portfolio-card">
+                        <img src="work-cover-3.jpg" alt="品牌标识设计" class="card-image">
+                        <div class="card-content">
+                            <h3>品牌标识设计</h3>
+                            <p>为初创公司设计的品牌标识</p>
+                        </div>
+                    </a>
+                </div>
+                <div class="portfolio-item web">
+                    <a href="portfolio-item4.html" class="portfolio-card">
+                        <img src="work-cover-4.jpg" alt="电商网站设计" class="card-image">
+                        <div class="card-content">
+                            <h3>电商网站设计</h3>
+                            <p>时尚电商平台的用户界面设计</p>
+                        </div>
+                    </a>
+                </div>
+                <div class="portfolio-item app">
+                    <a href="portfolio-item5.html" class="portfolio-card">
+                        <img src="work-cover-5.jpg" alt="社交应用界面" class="card-image">
+                        <div class="card-content">
+                            <h3>社交应用界面</h3>
+                            <p>社交媒体应用的交互设计</p>
+                        </div>
+                    </a>
+                </div>
+                <div class="portfolio-item brand">
+                    <a href="portfolio-item6.html" class="portfolio-card">
+                        <img src="work-cover-6.jpg" alt="品牌视觉系统" class="card-image">
+                        <div class="card-content">
+                            <h3>品牌视觉系统</h3>
+                            <p>为餐饮品牌设计的视觉识别系统</p>
+                        </div>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 设计服务 -->
+    <section class="services" id="services">
+        <div class="container">
+            <h2>设计服务</h2>
+            <div class="services-grid">
+                <div class="service-card">
+                    <h3>UI/UX设计</h3>
+                    <p>创建直观、美观的用户界面，提升用户体验和产品价值</p>
+                </div>
+                <div class="service-card">
+                    <h3>响应式开发</h3>
+                    <p>确保网站在各种设备上都能完美展示，提供一致的用户体验</p>
+                </div>
+                <div class="service-card">
+                    <h3>品牌设计</h3>
+                    <p>打造独特的品牌视觉形象，提升品牌辨识度和市场竞争力</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+
+    <!-- 联系方式 -->
+    <section class="contact" id="contact">
+        <div class="container">
+            <h2>联系方式</h2>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <h3>邮箱</h3>
+                        <p>contact@example.com</p>
+                    </div>
+                    <div class="contact-item">
+                        <h3>电话</h3>
+                        <p>138-0013-8000</p>
+                    </div>
+                    <div class="contact-item">
+                        <h3>地址</h3>
+                        <p>北京市朝阳区</p>
+                    </div>
+                    <div class="contact-item">
+                        <h3>社交媒体</h3>
+                        <p>微信：designer_royu</p>
+                        <p>微博：@设计师Royu</p>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 页脚 -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2026 个人品牌网站. 保留所有权利.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

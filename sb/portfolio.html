@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>个人品牌网站 - 作品展示</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- 导航栏 -->
+    <nav class="navbar">
+        <div class="container">
+            <a href="index.html" class="logo">LOGO</a>
+            <div class="nav-links">
+                <a href="index.html">首页</a>
+                <a href="about.html">技能</a>
+                <a href="portfolio.html" class="active">作品</a>
+                <a href="services.html">服务</a>
+                <a href="contact.html">联系方式</a>
+            </div>
+            <div class="burger">
+                <div class="line"></div>
+                <div class="line"></div>
+                <div class="line"></div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- 作品展示 -->
+    <section class="portfolio">
+        <div class="container">
+            <h2>作品展示</h2>
+            <div class="portfolio-filter">
+                <button class="filter-btn active" data-filter="all">全部</button>
+                <button class="filter-btn" data-filter="web">网页设计</button>
+                <button class="filter-btn" data-filter="app">APP设计</button>
+                <button class="filter-btn" data-filter="brand">品牌设计</button>
+            </div>
+            <div class="portfolio-grid">
+                <div class="portfolio-item web">
+                    <a href="portfolio-item1.html" class="portfolio-card">
+                        <img src="https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=modern%20corporate%20website%20design%2C%20minimalist%20style&image_size=landscape_4_3" alt="企业官网设计" class="card-image">
+                        <div class="card-content">
+                            <h3>企业官网设计</h3>
+                            <p>为科技公司设计的响应式官网</p>
+                        </div>
+                    </a>
+                </div>
+                <div class="portfolio-item app">
+                    <a href="portfolio-item2.html" class="portfolio-card">
+                        <img src="https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=mobile%20app%20interface%20design%2C%20health%20app%2C%20minimalist%20style&image_size=portrait_4_3" alt="移动应用界面" class="card-image">
+                        <div class="card-content">
+                            <h3>移动应用界面</h3>
+                            <p>健康管理应用的UI/UX设计</p>
+                        </div>
+                    </a>
+                </div>
+                <div class="portfolio-item brand">
+                    <a href="portfolio-item3.html" class="portfolio-card">
+                        <img src="https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=modern%20brand%20logo%20design%2C%20minimalist%20style&image_size=square" alt="品牌标识设计" class="card-image">
+                        <div class="card-content">
+                            <h3>品牌标识设计</h3>
+                            <p>为初创公司设计的品牌标识</p>
+                        </div>
+                    </a>
+                </div>
+                <div class="portfolio-item web">
+                    <a href="portfolio-item4.html" class="portfolio-card">
+                        <img src="https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=e-commerce%20website%20design%2C%20fashion%20store%2C%20minimalist%20style&image_size=landscape_4_3" alt="电商网站设计" class="card-image">
+                        <div class="card-content">
+                            <h3>电商网站设计</h3>
+                            <p>时尚电商平台的用户界面设计</p>
+                        </div>
+                    </a>
+                </div>
+                <div class="portfolio-item app">
+                    <a href="portfolio-item5.html" class="portfolio-card">
+                        <img src="https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=social%20media%20app%20interface%20design%2C%20minimalist%20style&image_size=portrait_4_3" alt="社交应用界面" class="card-image">
+                        <div class="card-content">
+                            <h3>社交应用界面</h3>
+                            <p>社交媒体应用的交互设计</p>
+                        </div>
+                    </a>
+                </div>
+                <div class="portfolio-item brand">
+                    <a href="portfolio-item6.html" class="portfolio-card">
+                        <img src="https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=brand%20visual%20identity%20system%2C%20restaurant%20brand%2C%20minimalist%20style&image_size=landscape_4_3" alt="品牌视觉系统" class="card-image">
+                        <div class="card-content">
+                            <h3>品牌视觉系统</h3>
+                            <p>为餐饮品牌设计的视觉识别系统</p>
+                        </div>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 页脚 -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2026 个人品牌网站. 保留所有权利.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
